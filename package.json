@@ -1,0 +1,12 @@
+{
+    "name": "Hydroserver01",
+    "description": "A Node-RED Project",
+    "version": "0.0.1",
+    "dependencies": {},
+    "node-red": {
+        "settings": {
+            "flowFile": "hydroserver01.json",
+            "credentialsFile": "hydroserver01_cred.json"
+        }
+    }
+}
